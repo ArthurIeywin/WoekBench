@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JadePlanejados | Móveis Planejados</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container nav">
+        <div class="brand">Jade<span>Planejados</span></div>
+        <nav>
+          <a href="#modulos">Módulos</a>
+          <a href="#orcamento">Pré-orçamento</a>
+          <a href="#processo">Como funciona</a>
+          <a href="#contato">Contato</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero container">
+        <div>
+          <p class="tag">Móveis planejados para renda média</p>
+          <h1>Seu projeto sob medida com preço claro e ajustável</h1>
+          <p class="subtitle">
+            Ambiente bonito, funcional e modular. Escolha apenas o que faz sentido
+            para você e monte um pré-orçamento em minutos.
+          </p>
+          <a class="btn-primary" href="#orcamento">Simular orçamento</a>
+        </div>
+        <div class="hero-card">
+          <h3>Combinações populares</h3>
+          <ul>
+            <li>Cozinha + Lavanderia</li>
+            <li>Quarto Casal + Home Office</li>
+            <li>Sala + Painel + Nichos</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="modulos" class="container section">
+        <div class="section-head">
+          <h2>Módulos organizados por ambiente</h2>
+          <p>Comece com o essencial e adicione upgrades quando quiser.</p>
+        </div>
+        <div id="catalogo" class="grid"></div>
+      </section>
+
+      <section id="orcamento" class="container section">
+        <div class="section-head">
+          <h2>Pré-orçamento ajustável</h2>
+          <p>Selecione módulos, personalize e veja o valor estimado instantaneamente.</p>
+        </div>
+        <div class="budget-layout">
+          <div id="selecoes" class="selection-list"></div>
+          <aside class="summary-card">
+            <h3>Resumo</h3>
+            <div class="summary-line"><span>Módulos</span><strong id="total-modulos">0</strong></div>
+            <div class="summary-line"><span>Subtotal</span><strong id="subtotal">R$ 0</strong></div>
+            <div class="summary-line"><span>Desconto combo</span><strong id="desconto">R$ 0</strong></div>
+            <div class="summary-line total"><span>Total estimado</span><strong id="total">R$ 0</strong></div>
+            <button class="btn-primary full" id="btn-whats">Solicitar atendimento</button>
+          </aside>
+        </div>
+      </section>
+
+      <section id="processo" class="container section steps">
+        <h2>Como funciona</h2>
+        <div class="step-grid">
+          <article><h3>1. Simule</h3><p>Monte seu pacote com os módulos ideais.</p></article>
+          <article><h3>2. Ajuste</h3><p>Escolha acabamento, ferragens e nível de marcenaria.</p></article>
+          <article><h3>3. Confirme</h3><p>Receba proposta final e cronograma de instalação.</p></article>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contato" class="footer">
+      <div class="container">
+        <p>JadePlanejados • Atendimento em todo o Brasil</p>
+        <p>WhatsApp: (11) 99999-9999 • contato@jadeplanejados.com</p>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
