@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JadePlanejados | Móveis planejados acessíveis</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar container">
+      <a href="#" class="logo">Jade<span>Planejados</span></a>
+      <nav class="nav">
+        <a href="#modulos">Módulos</a>
+        <a href="#orcamento">Pré-orçamento</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a class="btn btn-primary" href="#orcamento">Simular agora</a>
+    </header>
+
+    <main>
+      <section class="hero container">
+        <div>
+          <p class="tag">Móveis planejados para renda média</p>
+          <h1>Seu ambiente sob medida, com preço inteligente.</h1>
+          <p class="subtitle">
+            Combine módulos prontos, ajuste acabamentos e tenha uma estimativa
+            de investimento na hora — de forma clara, modular e sem burocracia.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#orcamento">Montar pré-orçamento</a>
+            <a class="btn btn-outline" href="#modulos">Ver módulos</a>
+          </div>
+        </div>
+        <aside class="hero-card">
+          <h3>Por que escolher a Jade?</h3>
+          <ul>
+            <li>Projeto limpo e funcional por ambiente.</li>
+            <li>Módulos combináveis para reduzir custo.</li>
+            <li>Parcelamento facilitado para renda média.</li>
+          </ul>
+        </aside>
+      </section>
+
+      <section id="modulos" class="container section">
+        <div class="section-head">
+          <h2>Módulos disponíveis</h2>
+          <p>Selecione apenas o que faz sentido para seu espaço.</p>
+        </div>
+        <div id="modulos-grid" class="modulos-grid"></div>
+      </section>
+
+      <section id="orcamento" class="container section">
+        <div class="section-head">
+          <h2>Pré-orçamento ajustável</h2>
+          <p>
+            Ajuste metragem, acabamento e prazo. Veja o valor estimado em tempo
+            real.
+          </p>
+        </div>
+
+        <div class="orcamento-layout">
+          <form id="budget-form" class="budget-panel">
+            <fieldset>
+              <legend>1) Ambientes</legend>
+              <div id="ambientes-checklist" class="checklist"></div>
+            </fieldset>
+
+            <fieldset>
+              <legend>2) Ajustes gerais</legend>
+              <label>
+                Metragem total aproximada (m²)
+                <input type="range" id="metragem" min="10" max="120" value="45" />
+                <strong><span id="metragem-label">45</span> m²</strong>
+              </label>
+
+              <label>
+                Nível de acabamento
+                <select id="acabamento">
+                  <option value="0.9">Econômico</option>
+                  <option value="1" selected>Intermediário</option>
+                  <option value="1.2">Premium acessível</option>
+                </select>
+              </label>
+
+              <label>
+                Prazo desejado
+                <select id="prazo">
+                  <option value="1.1">Até 30 dias</option>
+                  <option value="1" selected>45 a 60 dias</option>
+                  <option value="0.95">Acima de 60 dias</option>
+                </select>
+              </label>
+            </fieldset>
+          </form>
+
+          <aside class="resultado-panel" aria-live="polite">
+            <p class="small">Estimativa inicial</p>
+            <h3 id="valor-total">R$ 0</h3>
+            <p id="valor-faixa" class="small"></p>
+            <div class="resumo" id="resumo"></div>
+            <a class="btn btn-primary full" href="#contato">Quero proposta completa</a>
+          </aside>
+        </div>
+      </section>
+
+      <section id="contato" class="container section contato">
+        <h2>Pronto para o próximo passo?</h2>
+        <p>
+          Envie sua simulação para nossa equipe e receba um projeto preliminar
+          modular com condições para renda média.
+        </p>
+        <a class="btn btn-outline" href="mailto:contato@jadeplanejados.com.br">contato@jadeplanejados.com.br</a>
+      </section>
+    </main>
+
+    <footer class="container footer">
+      <small>© 2026 JadePlanejados — design minimalista, modular e clean.</small>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
